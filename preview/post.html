@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang='ko'>
+<head>
+<meta charset='utf-8'/>
+<meta name='viewport' content='width=device-width, initial-scale=1'/>
+<meta name='color-scheme' content='dark'/>
+<link rel='icon' type='image/svg+xml' href='../media/favicon.svg'/>
+<link rel='apple-touch-icon' href='../media/favicon.svg'/>
+<title>PLC 통신이 끊길 때 확인하는 순서 · 글 상세 미리보기</title>
+<link rel='preconnect' href='https://fonts.googleapis.com'/>
+<link rel='preconnect' href='https://fonts.gstatic.com' crossorigin/>
+<link href='https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap' rel='stylesheet'/>
+<link href='https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css' rel='stylesheet'/>
+<link rel='stylesheet' href='theme.css'/>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<div aria-hidden='true' class='bg'>
+  <div class='bg__orb bg__orb--a'></div>
+  <div class='bg__orb bg__orb--b'></div>
+  <div class='bg__orb bg__orb--c'></div>
+  <div class='bg__vignette'></div>
+</div>
+
+<svg aria-hidden='true' class='sprite' xmlns='http://www.w3.org/2000/svg'>
+  <symbol id='i-logo' viewBox='0 0 24 24'>
+    <path d='M3 6.5 12 2l9 4.5v11L12 22l-9-4.5z' fill='none' stroke='currentColor' stroke-linejoin='round' stroke-width='2'></path>
+    <path d='M12 2v20M3 6.5l9 4.5 9-4.5' fill='none' opacity='.55' stroke='currentColor' stroke-linejoin='round' stroke-width='2'></path>
+  </symbol>
+  <symbol id='i-menu' viewBox='0 0 24 24'>
+    <path d='M4 7h16M4 12h16M4 17h16' fill='none' stroke='currentColor' stroke-linecap='round' stroke-width='1.8'></path>
+  </symbol>
+  <symbol id='i-close' viewBox='0 0 24 24'>
+    <path d='M6 6l12 12M18 6 6 18' fill='none' stroke='currentColor' stroke-linecap='round' stroke-width='1.8'></path>
+  </symbol>
+  <symbol id='i-arrow' viewBox='0 0 16 16'>
+    <path d='M4.5 11.5 11.5 4.5M6 4.5h5.5V10' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.6'></path>
+  </symbol>
+  <symbol id='i-bolt' viewBox='0 0 24 24'>
+    <path d='M13 2 5 13h6l-1 9 8-11h-6z' fill='none' stroke='currentColor' stroke-linejoin='round' stroke-width='1.5'></path>
+  </symbol>
+</svg>
+
+<header class='nav' id='site-nav'>
+  <nav aria-label='주 메뉴' class='nav__inner'>
+    <a class='nav__logo' aria-label='져스텍 홈' href='index.html'>
+      <svg aria-hidden='true'><use href='#i-logo'></use></svg>
+    </a>
+    <ul class='nav__tabs' id='nav-tabs'>
+      <li><a href='index.html'>Home</a></li>
+      <li><a href='index.html#posts'>제어</a></li>
+      <li><a href='index.html#posts'>자동화</a></li>
+      <li><a href='index.html#posts'>비전</a></li>
+      <li><a href='index.html#posts'>유지보수</a></li>
+      <li class='nav__sep' aria-hidden='true'></li>
+      <li><a href='index.html#topics'>자료</a></li>
+      <li><a class='is-active' href='post.html'>소개</a></li>
+    </ul>
+    <div class='nav__right'>
+      <a class='nav__cta' href='index.html#subscribe'>RSS</a>
+    </div>
+    <button aria-controls='nav-tabs' aria-expanded='false' aria-label='메뉴 열기' class='nav__burger' id='nav-burger' type='button'>
+      <svg aria-hidden='true' class='i-menu'><use href='#i-menu'></use></svg>
+      <svg aria-hidden='true' class='i-close'><use href='#i-close'></use></svg>
+    </button>
+  </nav>
+</header>
+
+<main id='main'>
+  <div class='wrap'>
+    <article class='post' data-section='ARTICLE' id='post'>
+      <div class='sec__label mono'>
+        <span>Post / <b>Article</b></span>
+        <span><time datetime='2026-12-29'>2026년 12월 29일</time></span>
+      </div>
+      <header class='post-head'>
+        <p class='eyebrow mono'><a href='index.html#posts'>제어</a></p>
+        <h1 class='post-title'>PLC 통신이 끊길 때 확인하는 순서</h1>
+        <div class='share-row mono'>
+          <span>by 져스텍</span>
+          <span><time datetime='2026-12-29'>2026년 12월 29일</time></span>
+          <span>2 comments</span>
+        </div>
+      </header>
+      <div class='post-body' id='post-body'>
+        <p>통신이 끊기면 먼저 프로그램을 의심하게 됩니다. 하지만 현장에서 실제로 문제가 되는 곳은 대부분 전선과 설정입니다. 확인 순서를 정해 두면 고민할 시간을 크게 줄일 수 있습니다.</p>
+        <h2>1. 램프를 먼저 본다</h2>
+        <p>모듈의 RUN, ERR, LINK 램프를 봅니다. RUN이 꺼져 있으면 프로그램 문제가 아니라 전원이나 모듈 접촉부터 확인합니다. LINK가 깜빡이지 않으면 케이블과 커넥터를 봅니다.</p>
+        <blockquote><p>램프 하나를 보는 데 10초면, 케이블을 다시 꽂는 데 10분이 걸립니다.</p></blockquote>
+        <h2>2. 같은 케이블을 다른 포트에 꽂아 본다</h2>
+        <p>문제가 케이블에 있는지 포트에 있는지 가르는 가장 빠른 방법입니다. 포트를 바꿨을 때 연결되면 케이블이나 커넥터를, 그대로면 설정을 봅니다.</p>
+        <pre><code>IP   : 192.168.0.10 / 24
+PORT : 5000 (TCP)
+UNIT : 0x01</code></pre>
+        <h2>3. 설정을 도면과 비교한다</h2>
+        <p>최근에 누군가 케이블을 옮겼다면 IP나 국번이 바뀌었을 수 있습니다. 통신 설정 화면을 열어 두고 도면과 한 줄씩 비교합니다.</p>
+        <ul>
+          <li>IP 주소와 서브넷이 같은 대역인지 확인합니다</li>
+          <li>포트 번호가 장비 설명서와 같은지 확인합니다</li>
+          <li>케이블을 뺐다 꽂은 뒤 연결을 다시 시험합니다</li>
+        </ul>
+        <table>
+          <thead><tr><th>확인</th><th>정상</th><th>의심할 곳</th></tr></thead>
+          <tbody>
+            <tr><td>RUN 램프</td><td>초록 불이 켜짐</td><td>전원, 모듈 접촉</td></tr>
+            <tr><td>LINK 램프</td><td>깜빡임</td><td>케이블, 커넥터</td></tr>
+            <tr><td>통신 설정</td><td>도면과 같음</td><td>IP, 국번, 포트</td></tr>
+          </tbody>
+        </table>
+        <p>이 순서대로 보면 대부분의 통신 문제는 10분 안에 원인을 찾을 수 있습니다. <a href='index.html#posts'>다른 제어 글</a>도 함께 읽어 보세요.</p>
+      </div>
+      <div class='post-labels'>
+        <a class='chip' href='index.html#posts'>제어</a>
+        <a class='chip' href='index.html#posts'>PLC</a>
+        <a class='chip' href='index.html#posts'>통신</a>
+      </div>
+    </article>
+
+    <nav aria-label='이전·다음 글' class='post-nav'>
+      <a href='index.html#posts'>
+        <span class='mono'>Latest</span>
+        <strong>최근 글 보기</strong>
+      </a>
+      <a class='next' href='index.html#posts'>
+        <span class='mono'>Previous</span>
+        <strong>지난 글 보기</strong>
+      </a>
+    </nav>
+
+    <div class='comments-wrap'>
+      <h3>댓글 2개</h3>
+      <p class='comments-message'>Blogger 댓글은 실제 블로그에서 이 자리에 표시됩니다.</p>
+      <div class='comment-form'>
+        <iframe height='90' title='댓글 작성' width='100%'></iframe>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class='footer'>
+  <div class='wrap'>
+    <div class='footer__grid'>
+      <div>
+        <a class='footer__brand' href='index.html'>
+          <svg aria-hidden='true'><use href='#i-logo'></use></svg>
+          <span>져스텍</span>
+        </a>
+        <p class='footer__blurb'>져스텍의 공장 자동화 기록. 현장 장비 셋업과 유지보수, 제어 기술을 짧게 정리합니다.</p>
+      </div>
+      <div>
+        <h5 class='mono'>둘러보기</h5>
+        <ul>
+          <li><a href='index.html'>Home</a></li>
+          <li><a href='index.html#posts'>모든 글</a></li>
+          <li><a href='index.html#subscribe'>RSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class='mono'>정보</h5>
+        <ul>
+          <li><a href='index.html'>소개</a></li>
+          <li><a href='index.html'>연락</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class='footer__bottom'>
+      <span>© 져스텍. All rights reserved.</span>
+      <div class='attribution'>Powered by Blogger.</div>
+    </div>
+  </div>
+</footer>
+
+<nav aria-label='이 페이지의 섹션' class='toc mono' id='toc' hidden='hidden'></nav>
+
+<script src='app.js'></script>
+</body>
+</html>
