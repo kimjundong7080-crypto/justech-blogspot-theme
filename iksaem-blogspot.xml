@@ -23,6 +23,9 @@
   <link href='https://fonts.googleapis.com' rel='preconnect'/>
   <link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
   <link href='https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Noto+Sans+KR:wght@300;400;500;700;900&amp;display=swap' rel='stylesheet'/>
+  <script type='text/javascript'>/* jt-home-head-redirect */if(location.pathname==='/')location.replace('/p/home.html');if(location.pathname==='/p/home.html')document.documentElement.setAttribute('data-theme','dark');</script>
+  <link href='https://cdn.jsdelivr.net/gh/kimjundong7080-crypto/reddit-blogspot-cdn@v1/assets/css/24-home.css' rel='stylesheet'/>
+  <script defer='defer' src='https://cdn.jsdelivr.net/gh/kimjundong7080-crypto/reddit-blogspot-cdn@v1/assets/js/24-home.js'></script>
   <b:include data='blog' name='all-head-content'/>
   <link href='https://cdn.jsdelivr.net/gh/kimjundong7080-crypto/justech-blogspot-theme@main/media/favicon.svg' rel='icon' type='image/svg+xml'/>
   <link href='https://cdn.jsdelivr.net/gh/kimjundong7080-crypto/justech-blogspot-theme@main/media/favicon.svg' rel='apple-touch-icon'/>
@@ -340,6 +343,11 @@ main{padding-top:var(--nav-h)}
   *,:before,:after{transition:none!important;animation:none!important}
   .js .reveal{opacity:1;transform:none}
 }
+
+/* ---------- home landing (shutupquick style) ---------- */
+html.jt-home-page .nav,html.jt-home-page .footer,html.jt-home-page .bg{display:none!important}
+html.jt-home-page body{background:#101412}
+html.jt-home-page .post-body{padding:0}
   ]]></b:skin>
 </head>
 

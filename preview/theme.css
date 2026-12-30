@@ -308,3 +308,8 @@ main{padding-top:var(--nav-h)}
   *,:before,:after{transition:none!important;animation:none!important}
   .js .reveal{opacity:1;transform:none}
 }
+
+/* ---------- home landing (shutupquick style) ---------- */
+html.jt-home-page .nav,html.jt-home-page .footer,html.jt-home-page .bg{display:none!important}
+html.jt-home-page body{background:#101412}
+html.jt-home-page .post-body{padding:0}
