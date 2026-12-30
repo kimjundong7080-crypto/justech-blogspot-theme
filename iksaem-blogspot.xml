@@ -22,8 +22,7 @@
   </b:if>
   <link href='https://fonts.googleapis.com' rel='preconnect'/>
   <link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
-  <link href='https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap' rel='stylesheet'/>
-  <link href='https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css' rel='stylesheet'/>
+  <link href='https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Noto+Sans+KR:wght@300;400;500;700;900&amp;display=swap' rel='stylesheet'/>
   <b:include data='blog' name='all-head-content'/>
   <link href='https://cdn.jsdelivr.net/gh/kimjundong7080-crypto/justech-blogspot-theme@main/media/favicon.svg' rel='icon' type='image/svg+xml'/>
   <link href='https://cdn.jsdelivr.net/gh/kimjundong7080-crypto/justech-blogspot-theme@main/media/favicon.svg' rel='apple-touch-icon'/>
@@ -37,8 +36,8 @@
   Edit the tokens first; everything else inherits from them.
 */
 :root{
-  --font-sans:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;
-  --font-display:'Space Grotesk',var(--font-sans);
+  --font-sans:'Noto Sans KR',sans-serif;
+  --font-display:'Noto Sans KR',var(--font-sans);
   --font-mono:'JetBrains Mono',ui-monospace,'SF Mono',Menlo,monospace;
 
   --bg:#1a1f2b;

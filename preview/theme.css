@@ -4,8 +4,8 @@
   Edit the tokens first; everything else inherits from them.
 */
 :root{
-  --font-sans:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;
-  --font-display:'Space Grotesk',var(--font-sans);
+  --font-sans:'Noto Sans KR',sans-serif;
+  --font-display:'Noto Sans KR',var(--font-sans);
   --font-mono:'JetBrains Mono',ui-monospace,'SF Mono',Menlo,monospace;
 
   --bg:#1a1f2b;
